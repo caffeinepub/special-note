@@ -1,0 +1,89 @@
+{
+  "kind": "build_request",
+  "title": "Special two-step message page with purplish-pink theme",
+  "projectName": "Special Note",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a dedicated frontend page that initially displays a large greeting message: \"Helloo, I know you told me not to comfort you about it, but I can't see my princess being sad, so it's just a small something.\"",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "create a special page which opens with a big  Helloo, I know you told me not to comfort you about it, but I can't see my princess being sad, so it's just a small something."
+        ]
+      },
+      "acceptanceCriteria": [
+        "When the page first loads, only the greeting (and a continue button) are visible.",
+        "The greeting is visually prominent (large type) and centered or clearly emphasized."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Add a clearly visible \"Continue\" button on the greeting view; on click/tap, transition to showing the full note text exactly as provided by the user (preserve line breaks).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "then a button click to continue then show this note:\nEven on quiet days.\nEven on heavy days.\nEven on \"I don't know what to say day\"\nJust so you know you don't have to perform around me, you can be yourself and I'm always gonna be here for you, If u wanna talk about it or just stay on call quietly, I'm good with both. I can't really figure out the real reason but if it's about the exam it's really alright, you put in a lot of effort and You should be proud of yourself. \nI love youuu <333"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Clicking the button replaces the greeting view with the note view (no backend calls required).",
+        "The note renders with the same paragraph/line structure as provided (including the three opening lines and the final \"I love youuu <333\").",
+        "The note content is readable on both desktop and mobile (no overflow off-screen; scrolling allowed if needed)."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Apply a purplish-pink background color to the special page and ensure the button has sufficient contrast and remains clearly visible in all states (default/hover/focus/disabled if applicable).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "keep bg color purplish pink and button should be visible properly"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The page background is purplish-pink.",
+        "The Continue button meets clear visual contrast against the background and remains readable/identifiable on hover and keyboard focus.",
+        "Keyboard users can tab to the Continue button and see a visible focus indicator."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Establish a coherent romantic, soft visual theme for the special page (typography, spacing, and subtle accents) consistent with the purplish-pink background, and apply it consistently across both the greeting and note views.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Greeting and note views share a consistent theme (fonts, spacing, and overall layout).",
+        "Design remains uncluttered and keeps the text as the primary focus."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for all user-facing text.",
+    "Do not modify any files under the immutable frontend paths listed in SYSTEM_CONTEXT; compose them from outside if needed.",
+    "No backend changes are required for this feature (static content and client-side state only)."
+  ],
+  "nonGoals": [
+    "User authentication or Internet Identity integration.",
+    "Persisting the message state across refreshes (e.g., remembering that the note was revealed).",
+    "Adding messaging/chat, notifications, or any real-time features."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

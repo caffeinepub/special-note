@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Single-page special message web page with a greeting screen and a button that reveals a supportive note on a purplish-pink background.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-dedicated-frontend-page-that-initially-displays-a-large-greeting-message-helloo-i-know-you-told-me-not-to-comfort-you-about-it-but-i-can-t-see-my-princess-being-sad-so-it-s-just-a-small-something",
+      "title": "Create a dedicated frontend page that initially displays a large greeting message: \"Helloo, I know you told me not to comfort you about it, but I can't see my princess being sad, so it's just a small something.\"",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-clearly-visible-continue-button-on-the-greeting-view-on-click-tap-transition-to-showing-the-full-note-text-exactly-as-provided-by-the-user-preserve-line-breaks",
+      "title": "Add a clearly visible \"Continue\" button on the greeting view; on click/tap, transition to showing the full note text exactly as provided by the user (preserve line breaks).",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-purplish-pink-background-color-to-the-special-page-and-ensure-the-button-has-sufficient-contrast-and-remains-clearly-visible-in-all-states-default-hover-focus-disabled-if-applicable",
+      "title": "Apply a purplish-pink background color to the special page and ensure the button has sufficient contrast and remains clearly visible in all states (default/hover/focus/disabled if applicable).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-establish-a-coherent-romantic-soft-visual-theme-for-the-special-page-typography-spacing-and-subtle-accents-consistent-with-the-purplish-pink-background-and-apply-it-consistently-across-both-the-greeting-and-note-views",
+      "title": "Establish a coherent romantic, soft visual theme for the special page (typography, spacing, and subtle accents) consistent with the purplish-pink background, and apply it consistently across both the greeting and note views.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a special page that opens with a big greeting message, then on button click shows a longer note; use a purplish-pink background and ensure the button has good visibility/contrast.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Special Note",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

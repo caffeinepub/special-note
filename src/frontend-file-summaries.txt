@@ -1,0 +1,8 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the SpecialNotePage as the sole view.",
+  "frontend/src/pages/SpecialNotePage.tsx": "Special message page with two-step flow - greeting screen with continue button that transitions to full note display, featuring purplish-pink gradient background and romantic styling.",
+  "frontend/src/components/NoteTextBlock.tsx": "Presentational component that renders the note text with preserved line breaks and romantic typography styling.",
+  "frontend/src/index.css": "Global styles with OKLCH color system including custom romantic theme colors (purplish-pink palette), gradient utilities, animations, and Crimson Text serif font import.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with romantic color tokens, custom border radius, shadow utilities, and fade-in animation for the special message page theme.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as no backend queries are required for this static message page."
+}

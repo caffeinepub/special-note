@@ -1,0 +1,94 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Special two-step message page with purplish-pink theme",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Add a dedicated special page that initially shows only the large greeting message and a Continue button.",
+      "acceptanceCriteria": [
+        "When the page first loads, only the greeting (and a continue button) are visible.",
+        "The greeting is visually prominent (large type) and centered or clearly emphasized."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/SpecialNotePage.tsx",
+          "operation": "create",
+          "description": "Create the dedicated SpecialNotePage React component that renders the greeting text exactly as provided and shows only the initial view by default (client-side state)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create an App component that wires the SpecialNotePage into the running app (so it is reachable as the dedicated page without requiring navigation elsewhere)."
+        },
+        {
+          "path": "frontend/src/main.tsx",
+          "operation": "modify",
+          "description": "Ensure the app renders the App component correctly (and, if necessary, adjust imports to align with newly created frontend/src/App.tsx and frontend/src/index.css)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement the Continue button interaction to transition from greeting view to the full note with preserved line breaks.",
+      "acceptanceCriteria": [
+        "Clicking the button replaces the greeting view with the note view (no backend calls required).",
+        "The note renders with the same paragraph/line structure as provided (including the three opening lines and the final \"I love youuu <333\").",
+        "The note content is readable on both desktop and mobile (no overflow off-screen; scrolling allowed if needed)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/SpecialNotePage.tsx",
+          "operation": "modify",
+          "description": "Add client-side state for the two-step flow; on Continue click/tap, replace the greeting view with the full note text exactly as provided, rendered with preserved line breaks (e.g., using pre-wrap semantics) and mobile-friendly layout/scrolling."
+        },
+        {
+          "path": "frontend/src/components/NoteTextBlock.tsx",
+          "operation": "create",
+          "description": "Create a small presentational component used by SpecialNotePage to render the note body with preserved line breaks and comfortable typography/spacing for desktop and mobile."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Apply a purplish-pink background and ensure the Continue button has strong contrast and accessible focus/hover states.",
+      "acceptanceCriteria": [
+        "The page background is purplish-pink.",
+        "The Continue button meets clear visual contrast against the background and remains readable/identifiable on hover and keyboard focus.",
+        "Keyboard users can tab to the Continue button and see a visible focus indicator."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/SpecialNotePage.tsx",
+          "operation": "modify",
+          "description": "Apply a purplish-pink background styling to the page container and ensure the Continue button is visually distinct with clear hover and focus-visible states. Use the shadcn-ui Button component to provide consistent interactive states and accessibility; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Create frontend/src/index.css to satisfy the existing import in main.tsx; include/forward Tailwind/base styles as needed (e.g., by importing ../index.css) and ensure focus-visible styles are not suppressed."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create a coherent romantic, soft visual theme (typography, spacing, subtle accents) consistent across greeting and note views.",
+      "acceptanceCriteria": [
+        "Greeting and note views share a consistent theme (fonts, spacing, and overall layout).",
+        "Design remains uncluttered and keeps the text as the primary focus."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/SpecialNotePage.tsx",
+          "operation": "modify",
+          "description": "Refine typography, spacing, and subtle accents (e.g., soft card/panel, gentle shadows, consistent max-width) so both steps share the same romantic, uncluttered theme while keeping text as the primary focus."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Optionally extend theme tokens (e.g., a named purplish-pink background/accent color) to keep styling consistent and reusable across both views without adding new global stylesheets."
+        }
+      ]
+    }
+  ]
+}

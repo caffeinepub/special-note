@@ -1,0 +1,17 @@
+{
+  "backend/main.mo": "Minimal Motoko canister with an empty actor.",
+  "feature_evidence.json": "Feature report mapping frontend files to implemented UI features and components.",
+  "frontend-file-summaries.txt": "Prewritten summaries describing each frontend file’s purpose for build reference.",
+  "frontend/index.css": "Base Tailwind and CSS variable definitions establishing core theming and color tokens.",
+  "frontend/index.html": "HTML template loading the root element and bootstrapping the React app.",
+  "frontend/src/App.tsx": "Root component rendering the SpecialNotePage.",
+  "frontend/src/components/NoteTextBlock.tsx": "Renders formatted note text with preserved spacing and romantic-themed typography.",
+  "frontend/src/hooks/useActor.ts": "React hook creating and refreshing a backend actor tied to Internet Identity.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Full Internet Identity auth context provider and hook for login, logout, and identity state.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder for backend query hooks.",
+  "frontend/src/index.css": "Global styles including romantic theme colors, gradients, utilities, and animations.",
+  "frontend/src/main.tsx": "React entrypoint initializing QueryClient and InternetIdentityProvider, then rendering App.",
+  "frontend/src/pages/SpecialNotePage.tsx": "Two-step romantic-themed page showing a greeting then full note text with animations and styled UI.",
+  "frontend/tailwind.config.js": "Configures Tailwind with custom color palettes, extended theming for a romantic style, container settings, and additional plugins.",
+  "project_state.json": "Stores the project’s state, including feature requirements, summaries, and metadata for a romantic-themed greeting-to-note web page."
+}

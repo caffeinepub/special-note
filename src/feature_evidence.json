@@ -1,0 +1,82 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-dedicated-frontend-page-that-initially-displays-a-large-greeting-message-helloo-i-know-you-told-me-not-to-comfort-you-about-it-but-i-can-t-see-my-princess-being-sad-so-it-s-just-a-small-something",
+      "featureTitle": "Create a dedicated frontend page that initially displays a large greeting message: \"Helloo, I know you told me not to comfort you about it, but I can't see my princess being sad, so it's just a small something.\"",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/main.tsx",
+        "frontend/src/pages/SpecialNotePage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-clearly-visible-continue-button-on-the-greeting-view-on-click-tap-transition-to-showing-the-full-note-text-exactly-as-provided-by-the-user-preserve-line-breaks",
+      "featureTitle": "Add a clearly visible \"Continue\" button on the greeting view; on click/tap, transition to showing the full note text exactly as provided by the user (preserve line breaks).",
+      "files": [
+        "frontend/src/components/NoteTextBlock.tsx",
+        "frontend/src/pages/SpecialNotePage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-purplish-pink-background-color-to-the-special-page-and-ensure-the-button-has-sufficient-contrast-and-remains-clearly-visible-in-all-states-default-hover-focus-disabled-if-applicable",
+      "featureTitle": "Apply a purplish-pink background color to the special page and ensure the button has sufficient contrast and remains clearly visible in all states (default/hover/focus/disabled if applicable).",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/src/pages/SpecialNotePage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-establish-a-coherent-romantic-soft-visual-theme-for-the-special-page-typography-spacing-and-subtle-accents-consistent-with-the-purplish-pink-background-and-apply-it-consistently-across-both-the-greeting-and-note-views",
+      "featureTitle": "Establish a coherent romantic, soft visual theme for the special page (typography, spacing, and subtle accents) consistent with the purplish-pink background, and apply it consistently across both the greeting and note views.",
+      "files": [
+        "frontend/src/pages/SpecialNotePage.tsx",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
